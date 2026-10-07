@@ -1,4 +1,10 @@
-from functools import reduce
-k=['p','y','t','o','n']
-result=reduce(lambda x,y: x+y,k)
-print(result)
+n=5
+for i in range(1, n + 1):
+    for j in range(1, n - i + 1):
+            print(" ", end="")
+    for j in range(1, i + 1):
+        if j == 1 or j == i or i == n:
+            print('*', end=" ")
+        else:
+            print(" ", end=" ")
+    print()
